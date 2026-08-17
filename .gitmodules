@@ -1,0 +1,6 @@
+[submodule "backend"]
+	path = backend
+	url = https://github.com/ronaldowa/api-ia-agent-rag-.git
+[submodule "frontend"]
+	path = frontend
+	url = https://github.com/ronaldowa/frontend-delivery.git
