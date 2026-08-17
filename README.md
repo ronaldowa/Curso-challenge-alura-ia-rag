@@ -239,6 +239,7 @@ npm run build
 
 ## Documentacao Detalhada
 
+- [Documentacao do projeto e fluxogramas](docs/PROJETO.md)
 - [README do backend](backend/README.md)
 - [README do frontend](frontend/README.md)
 
